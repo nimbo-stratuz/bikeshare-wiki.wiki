@@ -5,3 +5,4 @@
 * [[Izposoja in vračilo kolesa]]
 * [[Registracija kolesa]]
 * [[Plačila]]
+* [[Ocenjevanje koles]]
