@@ -7,7 +7,7 @@ Nimbo Stratuz Bikeshare je platforma, kjer lahko oseba svoje kolo odda v najem i
 Pametne ključavnice so opremljene z GPS oddajniki, polnijo pa se preko baterije, ki jo mora uporabnik napolniti vsakih 30 dni.
 
 
-### Postopek uporabe za oddajalca kolesa (Nimbo)
+### Postopek uporabe za oddajalca kolesa
 1. Oseba vloži zahtevek za oddajo svojega kolesa v sistem. (Slika kolesa, podatki, ...)
 2. Ob vložitvi zahtevka poravna znesek za pridobitev pametne ključavnice, ki jo prejme po pošti.
 3. Pametno ključavnico namesti na kolo in v aplikaciji označi, da je kolo pripravljeno za izposojo.
@@ -15,7 +15,7 @@ Pametne ključavnice so opremljene z GPS oddajniki, polnijo pa se preko baterije
 5. Baterijo na ključavnici je potrebno napolniti vsakih 30 dni, na kar vas opozori tudi sistem.
 
 
-### Postopek uporabe za izposojevalca kolesa (Stratuz)
+### Postopek uporabe za izposojevalca kolesa
 1. Oseba se prijavi na platformo, kjer potrdi svoj račun s telefonsko številko (in osebnim dokumentom?)
 2. Izbere način plačila in začne uporabljati aplikacijo. (cena izposoje /min)
 3. Po opravljeni vožnji lahko izposojevalec oceni kolo in poda morebitne zahtevke za servisiranje.
