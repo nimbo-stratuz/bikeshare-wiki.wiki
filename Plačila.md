@@ -1,2 +1,2 @@
 # Plačila
-Mikrostoritev bo skrbela za plačila storitve izposojanja koles in nakazila uporabnikom, ki oddajajo kolesa.
+Mikrostoritev bo skrbela za plačila storitve izposojanja koles in nakazila plačilo uporabnikom, ki oddajajo kolesa. Komunicira s storitvijo izposoja oziroma vračilo kolesa, saj se plačilo izvrši ob vračilu kolesa.
