@@ -1,4 +1,4 @@
-## [[Home]]
+### [[Home]]
 
-## **Mikrostoritve**
+### **Mikrostoritve**
 * [[Katalog koles]]
