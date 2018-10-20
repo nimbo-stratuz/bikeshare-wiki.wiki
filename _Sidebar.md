@@ -2,3 +2,5 @@
 
 ### **Mikrostoritve**
 * [[Katalog koles]]
+* [[Izposoja in vračilo kolesa]]
+* [[Registracija kolesa]]
