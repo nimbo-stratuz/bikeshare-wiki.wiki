@@ -1,4 +1,4 @@
-[Home](https://github.com/nimbo-stratuz/bikeshare-wiki/wiki)
+[[Home]]
 
-Mikrostoritve
-* [Katalog koles](https://github.com/nimbo-stratuz/bikeshare-wiki/wiki/Katalog-koles)
+**Mikrostoritve**
+* [[Katalog koles]]
