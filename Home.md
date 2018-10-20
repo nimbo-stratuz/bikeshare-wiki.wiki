@@ -2,7 +2,7 @@
 
 
 ## Idejna zasnova storitve
-Nimbo Stratuz Bikeshare je platforma, kjer lahko oseba svoje kolo odda v najem in za to prejme plačilo. Celoten sistem deluje preko pametnih ključavnic, ki jo mora uporabnik kupiti, če želi začeti izposojati svoje kolo. Uporabnik kolesa, ga lahko prevzame, kjer se trenutno nahaja in kasneje parkira na svoji poljubni ciljni destinaciji.
+Nimbostratuz Bikeshare je platforma, kjer lahko oseba svoje kolo odda v najem in za to prejme plačilo. Celoten sistem deluje preko pametnih ključavnic, ki jo mora uporabnik kupiti, če želi začeti izposojati svoje kolo. Uporabnik kolesa, ga lahko prevzame, kjer se trenutno nahaja in kasneje parkira na svoji poljubni ciljni destinaciji.
 
 Pametne ključavnice so opremljene z GPS oddajniki, polnijo pa se preko baterije, ki jo mora uporabnik napolniti vsakih 30 dni.
 
