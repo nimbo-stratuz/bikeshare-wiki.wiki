@@ -7,3 +7,4 @@
 * [[Registracija kolesa in pametne ključavnice]]
 * [[Plačila]]
 * [[Ocenjevanje koles]]
+* [[Vreme]]
